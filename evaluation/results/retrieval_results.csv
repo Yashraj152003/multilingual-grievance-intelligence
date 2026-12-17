@@ -1,0 +1,31 @@
+query,language,expected_group,recall_at_5,reciprocal_rank
+Please look into this issue: The municipal water supply has stopped in our lane for three days.,English,INC001,1.0,1.0
+कृपया इस समस्या को देखें: सामुदायिक भवन के पास पाइपलाइन से पानी रिस रहा है और सड़क पर बह रहा है।,Hindi,INC002,1.0,1.0
+कृपया या समस्येकडे लक्ष द्या: आमच्या इमारतीत येणारे पाणी गढूळ असून त्याला दुर्गंधी येत आहे.,Marathi,INC003,1.0,1.0
+Please look into this issue: Water comes only for a few minutes every morning in our neighbourhood.,English,INC004,1.0,1.0
+कृपया इस समस्या को देखें: पिछले पाँच दिनों से सार्वजनिक नल में पानी नहीं आ रहा है।,Hindi,INC005,1.0,1.0
+कृपया या समस्येकडे लक्ष द्या: आमच्या रस्त्याबाहेरील पाण्याचा व्हॉल्व खराब झाला असून पाणी कमी दाबाने येते.,Marathi,INC006,1.0,1.0
+Please look into this issue: A deep pothole has formed near the bus stop and vehicles are swerving around it.,English,INC007,1.0,1.0
+कृपया इस समस्या को देखें: स्कूल के बाहर फुटपाथ की टाइलें टूटी हुई हैं और पैदल चलने वालों के लिए असुरक्षित हैं।,Hindi,INC008,1.0,1.0
+कृपया या समस्येकडे लक्ष द्या: मुख्य रस्त्याचा एक भाग खचला असून रस्ता असमान झाला आहे.,Marathi,INC009,1.0,1.0
+Please look into this issue: Road repair work was left incomplete and loose gravel is scattered everywhere.,English,INC010,1.0,1.0
+कृपया इस समस्या को देखें: बाजार के पास सड़क की सतह में दरारें हैं और वह टूट रही है।,Hindi,INC011,1.0,1.0
+कृपया या समस्येकडे लक्ष द्या: रस्त्यावरील मॅनहोलचे झाकण तुटल्यामुळे दुचाकीस्वारांना धोका निर्माण झाला आहे.,Marathi,INC012,1.0,1.0
+Please look into this issue: Garbage has not been collected from our street for four days.,English,INC013,1.0,1.0
+कृपया इस समस्या को देखें: बाजार के पास सार्वजनिक कूड़ेदान भरकर बाहर तक कचरा फैल रहा है।,Hindi,INC014,1.0,1.0
+कृपया या समस्येकडे लक्ष द्या: निवासी इमारतीजवळ कोणीतरी बांधकामाचा मलबा टाकला आहे.,Marathi,INC015,1.0,1.0
+Please look into this issue: The lane behind the shops has not been swept and is covered with litter.,English,INC016,1.0,1.0
+कृपया इस समस्या को देखें: कचरा उठाने वाली गाड़ी पूरे सप्ताह हमारे इलाके में नहीं आई है।,Hindi,INC017,1.0,1.0
+कृपया या समस्येकडे लक्ष द्या: समुदाय उद्यानाजवळील सडलेल्या कचऱ्यामुळे भटकी जनावरे जमा होत आहेत.,Marathi,INC018,1.0,1.0
+Please look into this issue: The streetlights on our road have not worked for the last five nights.,English,INC019,1.0,1.0
+कृपया इस समस्या को देखें: हर शाम कई बार बिजली चली जाती है।,Hindi,INC020,1.0,1.0
+कृपया या समस्येकडे लक्ष द्या: मैदानाजवळील विजेचा खांब धोकादायकरीत्या वाकला आहे.,Marathi,INC021,1.0,1.0
+Please look into this issue: A streetlight cable is hanging low above the footpath.,English,INC022,1.0,1.0
+कृपया इस समस्या को देखें: हमारी सोसायटी के पास ट्रांसफॉर्मर से तेज आवाज और चिंगारियाँ निकल रही हैं।,Hindi,INC023,1.0,1.0
+कृपया या समस्येकडे लक्ष द्या: दवाखान्याबाहेरील पथदिवा सूर्यास्तानंतरही बंद असतो.,Marathi,INC024,1.0,1.0
+Please look into this issue: The stormwater drain is blocked and rainwater is collecting on the road.,English,INC025,1.0,1.0
+कृपया इस समस्या को देखें: हमारे घरों के पास नाली से गंदा पानी बाहर बह रहा है।,Hindi,INC026,1.0,1.0
+कृपया या समस्येकडे लक्ष द्या: गटाराचे झाकण गायब असून उघडी गटार धोकादायक आहे.,Marathi,INC027,1.0,1.0
+Please look into this issue: A foul smell is coming from the blocked sewer line near the market.,English,INC028,1.0,1.0
+कृपया इस समस्या को देखें: बारिश रुकने के बाद भी सड़क के कोने पर पानी जमा रहता है।,Hindi,INC029,1.0,1.0
+कृपया या समस्येकडे लक्ष द्या: इमारतीबाहेरील गटार प्लास्टिकने भरली असून पाणी वाहून जात नाही.,Marathi,INC030,1.0,1.0

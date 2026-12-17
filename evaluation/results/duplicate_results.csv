@@ -1,0 +1,61 @@
+text_a,text_b,actual,predicted,similarity
+The municipal water supply has stopped in our lane for three days.,हमारी गली में तीन दिनों से नगर निगम की पानी की आपूर्ति बंद है।,1,1,0.9307
+The municipal water supply has stopped in our lane for three days.,A pipeline near the community hall is leaking and water is flowing onto the road.,0,0,0.7183
+A pipeline near the community hall is leaking and water is flowing onto the road.,सामुदायिक भवन के पास पाइपलाइन से पानी रिस रहा है और सड़क पर बह रहा है।,1,1,0.9335
+A pipeline near the community hall is leaking and water is flowing onto the road.,The water supplied to our building is muddy and has an unpleasant smell.,0,0,0.7137
+The water supplied to our building is muddy and has an unpleasant smell.,हमारी इमारत में आने वाला पानी गंदा है और उसमें बदबू आती है।,1,1,0.9355
+The water supplied to our building is muddy and has an unpleasant smell.,Water comes only for a few minutes every morning in our neighbourhood.,0,0,0.7229
+Water comes only for a few minutes every morning in our neighbourhood.,हमारे इलाके में हर सुबह केवल कुछ मिनटों के लिए पानी आता है।,1,1,0.9524
+Water comes only for a few minutes every morning in our neighbourhood.,A public tap has been dry for the past five days.,0,0,0.7017
+A public tap has been dry for the past five days.,पिछले पाँच दिनों से सार्वजनिक नल में पानी नहीं आ रहा है।,1,1,0.9173
+A public tap has been dry for the past five days.,The water valve outside our street is damaged and supply is very weak.,0,0,0.7128
+The water valve outside our street is damaged and supply is very weak.,हमारी सड़क के बाहर पानी का वाल्व खराब है और आपूर्ति बहुत कम है।,1,1,0.9384
+The water valve outside our street is damaged and supply is very weak.,The municipal water supply has stopped in our lane for three days.,0,0,0.8091
+A deep pothole has formed near the bus stop and vehicles are swerving around it.,बस स्टॉप के पास बड़ा गड्ढा हो गया है और वाहन उससे बचकर निकल रहे हैं।,1,1,0.9104
+A deep pothole has formed near the bus stop and vehicles are swerving around it.,"A section of the main road has sunk, leaving an uneven surface.",0,0,0.7907
+The footpath tiles outside the school are broken and unsafe for pedestrians.,स्कूल के बाहर फुटपाथ की टाइलें टूटी हुई हैं और पैदल चलने वालों के लिए असुरक्षित हैं।,1,1,0.9582
+The footpath tiles outside the school are broken and unsafe for pedestrians.,Road repair work was left incomplete and loose gravel is scattered everywhere.,0,0,0.7126
+"A section of the main road has sunk, leaving an uneven surface.",मुख्य सड़क का एक हिस्सा धँस गया है और सतह ऊबड़-खाबड़ हो गई है।,1,1,0.9427
+"A section of the main road has sunk, leaving an uneven surface.",The road surface near the market is cracked and breaking apart.,0,0,0.8343
+Road repair work was left incomplete and loose gravel is scattered everywhere.,सड़क की मरम्मत अधूरी छोड़ दी गई है और जगह-जगह बजरी फैली हुई है।,1,1,0.9368
+Road repair work was left incomplete and loose gravel is scattered everywhere.,A damaged manhole cover on the road is creating a hazard for two-wheelers.,0,0,0.7706
+The road surface near the market is cracked and breaking apart.,बाजार के पास सड़क की सतह में दरारें हैं और वह टूट रही है।,1,1,0.9546
+The road surface near the market is cracked and breaking apart.,A deep pothole has formed near the bus stop and vehicles are swerving around it.,0,0,0.7338
+A damaged manhole cover on the road is creating a hazard for two-wheelers.,सड़क पर टूटा हुआ मैनहोल ढक्कन दोपहिया वाहनों के लिए खतरा बन गया है।,1,1,0.9269
+A damaged manhole cover on the road is creating a hazard for two-wheelers.,The footpath tiles outside the school are broken and unsafe for pedestrians.,0,0,0.7113
+Garbage has not been collected from our street for four days.,हमारी सड़क से चार दिनों से कचरा नहीं उठाया गया है।,1,1,0.9569
+Garbage has not been collected from our street for four days.,The lane behind the shops has not been swept and is covered with litter.,0,0,0.7268
+The public dustbin near the market is overflowing and waste is spreading around it.,बाजार के पास सार्वजनिक कूड़ेदान भरकर बाहर तक कचरा फैल रहा है।,1,1,0.9504
+The public dustbin near the market is overflowing and waste is spreading around it.,The waste collection vehicle has skipped our locality for the whole week.,0,0,0.6791
+Someone has dumped construction waste beside the residential building.,किसी ने आवासीय इमारत के पास निर्माण का मलबा फेंक दिया है।,1,1,0.8982
+Someone has dumped construction waste beside the residential building.,Rotting waste near the community garden is attracting stray animals.,0,0,0.7314
+The lane behind the shops has not been swept and is covered with litter.,दुकानों के पीछे वाली गली की सफाई नहीं हुई है और वहाँ कूड़ा फैला है।,1,1,0.9065
+The lane behind the shops has not been swept and is covered with litter.,Garbage has not been collected from our street for four days.,0,0,0.7268
+The waste collection vehicle has skipped our locality for the whole week.,कचरा उठाने वाली गाड़ी पूरे सप्ताह हमारे इलाके में नहीं आई है।,1,1,0.9327
+The waste collection vehicle has skipped our locality for the whole week.,The public dustbin near the market is overflowing and waste is spreading around it.,0,0,0.6791
+Rotting waste near the community garden is attracting stray animals.,सामुदायिक बगीचे के पास सड़ता हुआ कचरा आवारा जानवरों को आकर्षित कर रहा है।,1,1,0.9474
+Rotting waste near the community garden is attracting stray animals.,Someone has dumped construction waste beside the residential building.,0,0,0.7314
+The streetlights on our road have not worked for the last five nights.,हमारी सड़क की स्ट्रीटलाइटें पिछले पाँच रातों से बंद हैं।,1,1,0.9356
+The streetlights on our road have not worked for the last five nights.,The transformer near our housing society is making loud noises and sparks.,0,0,0.675
+Power supply keeps going off several times every evening.,हर शाम कई बार बिजली चली जाती है।,1,1,0.9286
+Power supply keeps going off several times every evening.,The streetlight outside the clinic remains switched off after sunset.,0,0,0.6475
+An electric pole near the playground is leaning dangerously.,खेल के मैदान के पास बिजली का खंभा खतरनाक तरीके से झुका हुआ है।,1,1,0.8726
+An electric pole near the playground is leaning dangerously.,The streetlights on our road have not worked for the last five nights.,0,0,0.5362
+A streetlight cable is hanging low above the footpath.,फुटपाथ के ऊपर स्ट्रीटलाइट की तार नीचे लटक रही है।,1,1,0.9192
+A streetlight cable is hanging low above the footpath.,Power supply keeps going off several times every evening.,0,0,0.5311
+The transformer near our housing society is making loud noises and sparks.,हमारी सोसायटी के पास ट्रांसफॉर्मर से तेज आवाज और चिंगारियाँ निकल रही हैं।,1,1,0.905
+The transformer near our housing society is making loud noises and sparks.,An electric pole near the playground is leaning dangerously.,0,0,0.6524
+The streetlight outside the clinic remains switched off after sunset.,क्लिनिक के बाहर की स्ट्रीटलाइट सूर्यास्त के बाद भी बंद रहती है।,1,1,0.9516
+The streetlight outside the clinic remains switched off after sunset.,A streetlight cable is hanging low above the footpath.,0,0,0.674
+The stormwater drain is blocked and rainwater is collecting on the road.,बारिश का पानी निकालने वाली नाली बंद है और सड़क पर पानी जमा हो रहा है।,1,1,0.9289
+The stormwater drain is blocked and rainwater is collecting on the road.,The drain outside the building is filled with plastic and cannot carry water.,0,0,0.7924
+Sewage water is overflowing from the drain beside our homes.,हमारे घरों के पास नाली से गंदा पानी बाहर बह रहा है।,1,1,0.9273
+Sewage water is overflowing from the drain beside our homes.,The stormwater drain is blocked and rainwater is collecting on the road.,0,0,0.786
+The drainage cover is missing and the open drain is dangerous.,नाली का ढक्कन गायब है और खुली नाली खतरनाक है।,1,1,0.9205
+The drainage cover is missing and the open drain is dangerous.,Sewage water is overflowing from the drain beside our homes.,0,0,0.7577
+A foul smell is coming from the blocked sewer line near the market.,बाजार के पास बंद सीवर लाइन से बहुत बदबू आ रही है।,1,1,0.9324
+A foul smell is coming from the blocked sewer line near the market.,The drainage cover is missing and the open drain is dangerous.,0,0,0.6936
+Water remains logged at the street corner even after the rain has stopped.,बारिश रुकने के बाद भी सड़क के कोने पर पानी जमा रहता है।,1,1,0.9244
+Water remains logged at the street corner even after the rain has stopped.,A foul smell is coming from the blocked sewer line near the market.,0,0,0.6219
+The drain outside the building is filled with plastic and cannot carry water.,इमारत के बाहर की नाली प्लास्टिक से भरी है और पानी नहीं बहा पा रही है।,1,1,0.9218
+The drain outside the building is filled with plastic and cannot carry water.,Water remains logged at the street corner even after the rain has stopped.,0,0,0.7342

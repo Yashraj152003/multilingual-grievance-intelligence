@@ -1,0 +1,31 @@
+﻿test_id,complaint_text,language,expected_department,incident_group_id,source_type
+D001,The municipal water supply has stopped in our lane for three days.,English,Water Supply,INC001,synthetic_held_out_department_test
+D002,A pipeline near the community hall is leaking and water is flowing onto the road.,English,Water Supply,INC002,synthetic_held_out_department_test
+D003,The water supplied to our building is muddy and has an unpleasant smell.,English,Water Supply,INC003,synthetic_held_out_department_test
+D004,Water comes only for a few minutes every morning in our neighbourhood.,English,Water Supply,INC004,synthetic_held_out_department_test
+D005,A public tap has been dry for the past five days.,English,Water Supply,INC005,synthetic_held_out_department_test
+D006,The water valve outside our street is damaged and supply is very weak.,English,Water Supply,INC006,synthetic_held_out_department_test
+D007,A deep pothole has formed near the bus stop and vehicles are swerving around it.,English,Road Maintenance,INC007,synthetic_held_out_department_test
+D008,The footpath tiles outside the school are broken and unsafe for pedestrians.,English,Road Maintenance,INC008,synthetic_held_out_department_test
+D009,"A section of the main road has sunk, leaving an uneven surface.",English,Road Maintenance,INC009,synthetic_held_out_department_test
+D010,Road repair work was left incomplete and loose gravel is scattered everywhere.,English,Road Maintenance,INC010,synthetic_held_out_department_test
+D011,The road surface near the market is cracked and breaking apart.,English,Road Maintenance,INC011,synthetic_held_out_department_test
+D012,A damaged manhole cover on the road is creating a hazard for two-wheelers.,English,Road Maintenance,INC012,synthetic_held_out_department_test
+D013,Garbage has not been collected from our street for four days.,English,Sanitation,INC013,synthetic_held_out_department_test
+D014,The public dustbin near the market is overflowing and waste is spreading around it.,English,Sanitation,INC014,synthetic_held_out_department_test
+D015,Someone has dumped construction waste beside the residential building.,English,Sanitation,INC015,synthetic_held_out_department_test
+D016,The lane behind the shops has not been swept and is covered with litter.,English,Sanitation,INC016,synthetic_held_out_department_test
+D017,The waste collection vehicle has skipped our locality for the whole week.,English,Sanitation,INC017,synthetic_held_out_department_test
+D018,Rotting waste near the community garden is attracting stray animals.,English,Sanitation,INC018,synthetic_held_out_department_test
+D019,The streetlights on our road have not worked for the last five nights.,English,Electricity,INC019,synthetic_held_out_department_test
+D020,Power supply keeps going off several times every evening.,English,Electricity,INC020,synthetic_held_out_department_test
+D021,An electric pole near the playground is leaning dangerously.,English,Electricity,INC021,synthetic_held_out_department_test
+D022,A streetlight cable is hanging low above the footpath.,English,Electricity,INC022,synthetic_held_out_department_test
+D023,The transformer near our housing society is making loud noises and sparks.,English,Electricity,INC023,synthetic_held_out_department_test
+D024,The streetlight outside the clinic remains switched off after sunset.,English,Electricity,INC024,synthetic_held_out_department_test
+D025,The stormwater drain is blocked and rainwater is collecting on the road.,English,Drainage,INC025,synthetic_held_out_department_test
+D026,Sewage water is overflowing from the drain beside our homes.,English,Drainage,INC026,synthetic_held_out_department_test
+D027,The drainage cover is missing and the open drain is dangerous.,English,Drainage,INC027,synthetic_held_out_department_test
+D028,A foul smell is coming from the blocked sewer line near the market.,English,Drainage,INC028,synthetic_held_out_department_test
+D029,Water remains logged at the street corner even after the rain has stopped.,English,Drainage,INC029,synthetic_held_out_department_test
+D030,The drain outside the building is filled with plastic and cannot carry water.,English,Drainage,INC030,synthetic_held_out_department_test

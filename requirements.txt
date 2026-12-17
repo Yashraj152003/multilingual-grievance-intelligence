@@ -1,4 +1,6 @@
 requests
 python-dotenv
 numpy
+pandas
 streamlit
+scikit-learn
